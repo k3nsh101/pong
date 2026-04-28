@@ -31,3 +31,9 @@ Player 1 - `W`, `A`, `S`, `D`
 Player 2 - arrow keys
 
 Quit - `ESC`, `q`
+
+## Future updates
+
+### Assignment 1
+
+1. Implement AI for the other player
